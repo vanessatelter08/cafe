@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat café.com.br</title>
+</head>
+<body>
+    
+
+    <h1>⋆.˚ʙᴇᴍ ᴠɪɴᴅᴏ ᴀᴏ ᴄᴀᴛ ᴄᴀꜰé ≽^- ˕ -^≼<h1>
+    <h4>──────────────────────────────────────────────────────⋆🐾°</h4>
+    <h4>ꜰɪǫᴜᴇ ᴀ ᴠᴏɴᴛᴀᴅᴇ ᴘʀᴀ ꜰᴀᴢᴇʀ sᴇᴜ ᴘᴇᴅɪᴅᴏ!</h4>
+    
+    <h1>ɴᴏᴍᴇ ᴅᴏ ᴘᴇᴅɪᴅᴏ:</h1>
+      <label>Nome que deseja ser chamado: <input type="text" id="nome" placeholder="(Ex:rayanne xerecossaura rex)"></label>
+      <br>
+      <label>Quantos desse pedido deseja: <input type="text" id="quantidade" min="1" placeholder="⚠Coloque no minímo 1⚠"></label>
+      <br>
+
+
+
+    <h1>ᴍᴏɴᴛᴇ sᴇᴜ ᴘᴇᴅɪᴅᴏ ʟᴏɢᴏ ᴀʙᴀɪxᴏ:</h1>
+<!--cafe-->
+<h1>ᴄᴀғᴇs⋆☕︎ ˖:</h1>
+     <label> Escolha seu tipo de café:
+      <select id="Cafe"></select> Escolha a temperatura da sua bebida:<select id="temperatura"></select>
+     </label>
+    <br>
+    <h1>ᴇᴍ ǫᴜᴇ ᴅᴇsᴇᴊᴀ sᴇʀ sᴇʀᴠɪᴅᴏ::</h1>
+
+    <label> Escolha seu tamanho de copo:
+      <select id="Copos_cafe"></select>
+     </label>
+    <br> 
+
+    <label> Escolha seu tamanho de xícara
+      <select id="Xicaras_cafe"></select>
+     </label>
+    <br>
+
+   <h1>ᴏᴘᴄɪᴏɴᴀɪs:</h1>
+   
+    <label> Escolha se você gostaria de açúcar na sua bebida:
+      <select id="acucar_cafe"></select>
+     </label>
+    <br>
+
+   <label> Escolha se você gostaria de chocolate na sua bebida:
+    <select id="Chocolate_cafe"></select>
+   </label>
+  <br>
+
+   <label> Escolha se você gostaria de calda na sua bebida:
+    <select id="caldas_cafe"></select>
+   </label>
+  <br>
+
+   <label> Escolha se você gostaria de leite na sua bebida:
+    <select id="leites_cafe"></select>
+   </label>
+  <br>
+
+   </select>
+
+   <br>
+  <!--cha-->
+<h1>ᴄʜᴀs‧₊˚ 🍵 ⋅:</h1>
+    <label> Escolha seu tipo de chá:
+      <select id="Chas"></select>Escolha a temperatura da sua bebida:<select id="temperatura_cha"></select>
+     </label>
+    <br>
+    <h1>ᴇᴍ ǫᴜᴇ ᴅᴇsᴇᴊᴀ sᴇʀ sᴇʀᴠɪᴅᴏ:</h1>
+
+    <label> Escolha seu tamanho de copo:
+      <select id="Copos_cha"></select>
+     </label>
+    <br> 
+
+    <label> Escolha seu tamanho de xícara
+      <select id="Xicaras_cha"></select>
+     </label>
+    <br>
+
+   <h1>ᴏᴘᴄɪᴏɴᴀɪs:</h1>
+   
+    <label> Escolha se você gostaria de açúcar na sua bebida:
+      <select id="acucar_cha"></select>
+     </label>
+    <br>
+
+   <label> Escolha se você gostaria de chocolate na sua bebida:
+    <select id="Chocolate_cha"></select>
+   </label>
+  <br>
+
+   <label> Escolha se você gostaria de calda na sua bebida:
+    <select id="caldas_cha"></select>
+   </label>
+  <br>
+
+   <label> Escolha se você gostaria de leite na sua bebida:
+    <select id="leites_cha"></select>
+   </label>
+  <br>
+   </select>
+
+   
+  
+  <h1>ᴄᴏᴍɪᴅᴀs:</h1>
+   <label> Escolha se você gostaria de alguma comida salgada: 
+    <select id="donuts_S"></select>
+   </label>
+  <br>
+   <label> Escolha se você gostaria de alguma comida doce:
+    <select id="donuts_D"></select>
+   </label>
+  <form>
+  <br>
+  <h1>ᴏʙsᴇʀᴠᴀçãᴏ:</h1>
+    <label>Se tiver alguma observação sobre sua bebida ou comida nos diga!</label>
+    <input id="observacoes" type="text" placeholder="(Ex: alergias, restições,etc...)">
+  <br>
+  <h1>ᴄᴀʀʀɪɴʜᴏ</h1>
+  <table id="tabela_carrinho">
+    <thead><tr><th>│Item│</th><th>Detalhes│</th><th>Unitário│</th><th>Quantidade│</th><th>Subtotal│</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <p>Total: <span id="valor total">R$0</span></p>
+  <button onclick="limparCarrinho()">Limpar</button>
+
+  <br>
+  <h1>ғᴏʀᴍᴀ ᴅᴇ ᴘᴀɢᴀᴍᴇɴᴛᴏ💸:</h1>
+  <br>
+  <label>
+  <input type="radio" name="forma_pagamento" id="forma_pagamento" value="Pix" >Pix
+  </label>
+  <label>
+  <input type="radio" name="forma_pagamento" id="forma_pagamento" value="Cartão de crédito">Cartão de crédito 
+  </label>
+  <label>
+  <input type="radio" name="forma_pagamento" id="forma_pagamento" value="Cartão de débito">Cartão de débito
+  </label>
+  <label>
+  <input type="radio" name="forma_pagamento" id="forma_pagamento" value="Dinheiro físico">Dinheiro físico
+  </label>
+  <label>
+  <input type="radio" name="forma_pagamento" id="forma_pagamento" value="Vale refeição">Vale de refeição
+  </label>
+  <br><br>
+  
+  <button type="button" onclick="gerarRelatorio()">Terminar pedido</button><br>
+ 
+
+    </form>
+    
+  <div id="relatorio"></div>
+  <br>
+   <button onclick="window.print()">Gerar PDF do Relatório</button>
+
+   <script src="script.js"></script>
+   <link rel="stylesheet" href="style.css">
+</body>
+</html>
